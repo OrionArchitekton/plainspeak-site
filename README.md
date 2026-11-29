@@ -1,6 +1,6 @@
 # plainspeak-site
 
-Vite/React microsite for the `Plainspeak` project page at
+Astro/Preact microsite for the `Plainspeak` project page at
 `https://www.danmercede.com/works/plainspeak/`.
 
 ## Role
